@@ -27,20 +27,20 @@
 		"gsap": "^3.15.1",
 		"modern-screenshot": "^4.7.0",
 		"pinia": "^4.1.0",
-		"vue": "^3.5.44"
+		"vue": "^3.5.46"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/19h47/truth-or-dare.git"
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.64.1",
-		"@types/node": "^26.6.6",
-		"@vitejs/plugin-vue": "^6.0.10",
+		"@playwright/test": "^1.65.1",
+		"@types/node": "^26.6.11",
+		"@vitejs/plugin-vue": "^6.0.11",
 		"@vue/tsconfig": "^0.9.1",
-		"prettier": "^3.9.10",
+		"prettier": "^3.10.1",
 		"typescript": "~6.0.3",
-		"vite": "^8.3.5",
+		"vite": "^8.4.0",
 		"vue-tsc": "^3.3.14"
 	},
 	"prettier": {
